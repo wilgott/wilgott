@@ -16,6 +16,10 @@ If you're building agent infrastructure or want to trade horror stories about pr
 ## 🚀 Projects
 
 
+### <a href="https://pagefloat.app/">Pagefloat.app</a>
+Turn PDFs into searchable web publications with a mobile-friendly reader and a permanent shareable link. Publish catalogs, magazines, brochures, or reports and replace the PDF behind the same URL.
+
+
 ### <a href="https://outpost16.com">Outpost16.com</a>
 Growth operating workspace for founders building multiple products. Bring product analytics, traffic, search, authority, publishing, and outbound signals into one calm view—then turn what changed into a clear next action. Keep growth in sight across your portfolio without living in six dashboards.
 
