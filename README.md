@@ -24,6 +24,10 @@ Turn PDFs into searchable web publications with a mobile-friendly reader and a p
 Growth operating workspace for founders building multiple products. Bring product analytics, traffic, search, authority, publishing, and outbound signals into one calm view—then turn what changed into a clear next action. Keep growth in sight across your portfolio without living in six dashboards.
 
 
+### <a href="https://birdly.wilgott.com">Birdly</a>
+Deal-sourcing workspace for crews. Share signals, compare margins, and move on an opportunity together while it is still there—instead of losing it in group chat.
+
+
 ### <a href="https://klinky.io">Klinky.io</a>
 A/B testing micro-SaaS for marketers, product people, and solo entrepreneurs. Split one link between two destinations—no code, no install, no pricing table while early. Test landing pages, no-code workflows, or new paths before full rollout.
 
@@ -34,6 +38,14 @@ Competitor monitoring for product people and solo entrepreneurs. Track any URL d
 
 ### <a href="https://vault.wilgott.com/">AI Vault Asset</a>
 Durable shared vault + hosted MCP so Claude, Cursor, and cloud agents can save → find → promote files without DIY tunnels or a local storage as source of truth. Inbox for messy dumps, library when it matters. Org seats, scoped tokens, audit. Free to start.
+
+
+### <a href="https://notaryhub.io">NotaryHub.io</a>
+Texas-first notary marketplace. Describe the signing, get responses from notaries and signing agents who serve the area, and agree availability, travel, and pricing before anyone commits. Free to submit, no obligation.
+
+
+### <a href="https://klaraplan.app">Klara.app</a>
+Long-term financial planning for households rather than experts. Klara turns income, savings, debts, and assets into one calm fifty-year projection with visible assumptions, scenario comparisons, and milestones like retirement or a home. No bank login.
 
 
 ---
